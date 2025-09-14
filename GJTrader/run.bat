@@ -1,0 +1,1 @@
+C:/Trade/venv/Scripts/python.exe c:/Trade/GJTrader/gj_server.py
